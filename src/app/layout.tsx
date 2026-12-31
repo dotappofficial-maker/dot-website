@@ -15,6 +15,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://dotapp-official.vercel.app"),
   title: "DOT — Train. Fuel. Connect.",
   description:
     "Workouts, nutrition, and coaching—built for Personal, Coaches, and Gym Owners.",
@@ -22,6 +23,8 @@ export const metadata: Metadata = {
     title: "DOT — Train. Fuel. Connect.",
     description:
       "Workouts, nutrition, and coaching—built for Personal, Coaches, and Gym Owners.",
+    url: "https://dotapp-official.vercel.app",
+    siteName: "DOT",
     type: "website",
     images: [
       {

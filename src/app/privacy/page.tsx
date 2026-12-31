@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Privacy Policy — DOT",
   description:
     "How DOT collects, uses, secures, and lets you export or delete your data.",
+  alternates: {
+    canonical: "/privacy",
+  },
 };
 
 const PRIVACY_SECTIONS = [

@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import DotGrid from "@/components/DotGrid";
 import { HeroPhoneMockup } from "@/components/PhoneMockups";
 import { RolePillars } from "@/components/RolePillars";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 function StoreBadges() {
   return (

@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Terms of Service — DOT",
   description:
     "Terms governing use of DOT for gym members, personal trainers, and gym owners.",
+  alternates: {
+    canonical: "/terms",
+  },
 };
 
 const TERMS_SECTIONS = [
