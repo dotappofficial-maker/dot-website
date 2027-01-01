@@ -6,8 +6,8 @@ export function HeroPhoneMockup() {
   return (
     <div className="relative mx-auto flex w-full max-w-[620px] items-center justify-center py-6">
       {/* Left Phone — Trainer Home */}
-      <div className="relative z-10 -mr-6 mt-6 aspect-[9/19] w-[140px] -rotate-6 rounded-[28px] bg-[#0F172A] p-1 shadow-xl ring-1 ring-black/15 transition-transform duration-300 hover:-translate-y-2 sm:-mr-8 sm:w-[185px] sm:rounded-[34px] sm:p-1.5">
-        <div className="h-full w-full overflow-hidden rounded-[24px] bg-white sm:rounded-[28px]">
+      <div className="relative z-10 -mr-5 mt-6 aspect-[9/19] w-[118px] -rotate-6 rounded-[24px] bg-[#0F172A] p-1 shadow-xl ring-1 ring-black/15 transition-transform duration-300 hover:-translate-y-2 sm:-mr-8 sm:w-[185px] sm:rounded-[34px] sm:p-1.5">
+        <div className="h-full w-full overflow-hidden rounded-[20px] bg-white sm:rounded-[28px]">
           <img
             src="/images/trainer-home.jpg"
             alt="DOT Coach home screen"
@@ -17,8 +17,8 @@ export function HeroPhoneMockup() {
       </div>
 
       {/* Center Phone — Member Home */}
-      <div className="relative z-20 aspect-[9/19] w-[155px] rounded-[30px] bg-[#0F172A] p-1 shadow-2xl ring-1 ring-black/20 transition-transform duration-300 hover:-translate-y-2 sm:w-[205px] sm:rounded-[36px] sm:p-1.5">
-        <div className="h-full w-full overflow-hidden rounded-[26px] bg-white sm:rounded-[30px]">
+      <div className="relative z-20 aspect-[9/19] w-[134px] rounded-[26px] bg-[#0F172A] p-1 shadow-2xl ring-1 ring-black/20 transition-transform duration-300 hover:-translate-y-2 sm:w-[205px] sm:rounded-[36px] sm:p-1.5">
+        <div className="h-full w-full overflow-hidden rounded-[22px] bg-white sm:rounded-[30px]">
           <img
             src="/images/member-home.jpg"
             alt="DOT Personal home screen"
@@ -28,8 +28,8 @@ export function HeroPhoneMockup() {
       </div>
 
       {/* Right Phone — Owner Home */}
-      <div className="relative z-10 -ml-6 mt-6 aspect-[9/19] w-[140px] rotate-6 rounded-[28px] bg-[#0F172A] p-1 shadow-xl ring-1 ring-black/15 transition-transform duration-300 hover:-translate-y-2 sm:-ml-8 sm:w-[185px] sm:rounded-[34px] sm:p-1.5">
-        <div className="h-full w-full overflow-hidden rounded-[24px] bg-white sm:rounded-[28px]">
+      <div className="relative z-10 -ml-5 mt-6 aspect-[9/19] w-[118px] rotate-6 rounded-[24px] bg-[#0F172A] p-1 shadow-xl ring-1 ring-black/15 transition-transform duration-300 hover:-translate-y-2 sm:-ml-8 sm:w-[185px] sm:rounded-[34px] sm:p-1.5">
+        <div className="h-full w-full overflow-hidden rounded-[20px] bg-white sm:rounded-[28px]">
           <img
             src="/images/owner-home.jpg"
             alt="DOT Gym Owner home screen"

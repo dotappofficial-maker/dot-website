@@ -15,7 +15,7 @@ function StoreBadges() {
     <div className="mt-8 flex flex-wrap items-center gap-3">
       {/* Primary CTA: Direct Android APK */}
       <a
-        href="/downloads/dot-android.apk"
+        href="https://github.com/dotappofficial-maker/dot-website/releases/download/v1.0.0/DOT-v1.0.0.apk"
         download
         className="inline-flex items-center gap-2.5 rounded-xl bg-[#0F172A] px-5 py-3 text-left text-white transition-opacity hover:opacity-90"
       >
@@ -125,7 +125,7 @@ export default function Home() {
           </nav>
 
           <a
-            href="/downloads/dot-android.apk"
+            href="https://github.com/dotappofficial-maker/dot-website/releases/download/v1.0.0/DOT-v1.0.0.apk"
             download
             className="justify-self-end rounded-lg bg-[#0F172A] px-4 py-2 text-xs font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E9] focus-visible:ring-offset-2 sm:text-sm"
           >
@@ -162,7 +162,7 @@ export default function Home() {
 
           <div className="relative z-10 mx-auto max-w-6xl px-6 pb-24 pt-16 sm:pt-24">
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
-            <div className="text-left lg:col-span-6">
+            <div className="min-w-0 text-left lg:col-span-6">
               <div className="inline-flex items-center gap-2.5 rounded-full border border-[#CBD5E1]/80 bg-white/70 py-1 pl-1.5 pr-3.5 text-xs font-medium text-[#0F172A] backdrop-blur-xs">
                 <span className="flex -space-x-2">
                   <img
@@ -197,7 +197,7 @@ export default function Home() {
               <StoreBadges />
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <HeroPhoneMockup />
             </div>
           </div>
@@ -223,7 +223,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3">
             <a
-              href="/downloads/dot-android.apk"
+              href="https://github.com/dotappofficial-maker/dot-website/releases/download/v1.0.0/DOT-v1.0.0.apk"
               download
               className="inline-flex items-center gap-2 rounded-full bg-[#0F172A] px-8 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:opacity-95 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E9] focus-visible:ring-offset-2"
             >
